@@ -32,11 +32,11 @@
 
  🌐 Connect With Me
 
- 📧 Email: (Sikkim Remegio:sikkim.remegio@one.uz.edu.ph)
+ 📧 Email: Sikkim Remegio:sikkim.remegio@one.uz.edu.ph
 
 ---
 
-## 🌼 Fun Fact
+🌼 Fun Fact
 
 > I’m just starting my coding journey, but I’m excited to learn and grow every day 🚀
 
