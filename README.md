@@ -32,7 +32,7 @@
 
  🌐 Connect With Me
 
- 📧 Email: [sikkim.remegio@one.uz.edu.ph](Sikkim Remegio:sikkim.remegio@one.uz.edu.ph)
+ 📧 Email: (Sikkim Remegio:sikkim.remegio@one.uz.edu.ph)
 
 ---
 
