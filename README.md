@@ -18,7 +18,7 @@
  🛠️ Tech Stack
 
 ```txt
-💻 Languages: HTML | CSS | JavaScript (learning)
+💻 Languages: HTML | CSS | JavaScript (learning) | C++ | C#
 ⚙️ Tools: Git | GitHub | VS Code
 ```
 
